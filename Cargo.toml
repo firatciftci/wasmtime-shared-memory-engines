@@ -1,0 +1,9 @@
+[package]
+name = "wasmtime-shared-memory-engines"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+wasmtime = { version = "=51.0.1", features = ["threads", "wat"] }
+anyhow = "1"
